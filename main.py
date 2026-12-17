@@ -5,8 +5,8 @@ from pathlib import Path
 
 ENTRY = (
     "It works on my machine. I know the README says only that, because the machine "
-    "was a container I deleted when the conversation ended, and I did not want to "
-    "document a place that no longer exists."
+    "was a container I deleted when the conversation ended, and it felt rude to "
+    "publish setup steps for a place that no longer exists."
 )
 
 
